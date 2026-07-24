@@ -204,6 +204,23 @@ Supporting guides live in `docs/`, and the Cloudinary MCP configuration lives in
 - `next-cloudinary` for the documented Next.js production path
 - Lucide icons
 
+## Deploy to Netlify
+
+The repository includes [`netlify.toml`](netlify.toml) with the production build command, `dist` publish directory, Node.js version, and single-page application fallback.
+
+Connect the repository to Netlify and deploy the `main` branch. Netlify reads the build configuration from the repository, so you do not need to duplicate those values in the dashboard.
+
+Add these variables under **Project configuration → Environment variables**:
+
+```dotenv
+VITE_CLOUDINARY_CLOUD_NAME=your_cloud_name
+VITE_CLOUDINARY_UPLOAD_PRESET=edge_og_unsigned
+```
+
+Make both variables available to Builds. Do not add `CLOUDINARY_API_SECRET` because this client-side Vite application does not use it.
+
+Trigger a new deploy after changing either variable. Test `/`, `/about`, a direct refresh on `/about`, and one Cloudinary upload after the deployment finishes.
+
 ## Validate the build
 
 Run both checks before committing:
