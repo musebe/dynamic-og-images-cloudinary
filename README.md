@@ -19,7 +19,7 @@ The studio connects the full social-image workflow in one interface:
 
 ## How the image pipeline works
 
-Every editor change creates a new Cloudinary transformation URL. Cloudinary generates the derivative when a platform requests that URL and serves later requests through its content delivery network (CDN).
+Every editor change creates a new Cloudinary transformation URL. Cloudinary generates the derivative when a platform requests that URL and distributes later responses through its global delivery infrastructure.
 
 ```mermaid
 flowchart LR

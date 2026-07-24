@@ -355,8 +355,8 @@ export function StudioPage() {
                   </h2>
                   <p className="mt-1 max-w-2xl text-sm leading-6 text-ink/58">
                     Every edit updates a Cloudinary transformation URL. The first
-                    request creates the derivative; following requests are served
-                    from the CDN edge.
+                    request creates the derivative; following requests are
+                    distributed through Cloudinary&apos;s global delivery infrastructure.
                   </p>
                 </div>
               </div>
@@ -365,7 +365,7 @@ export function StudioPage() {
                 {[
                   [ImageIcon, 'Crop', '1200 × 630'],
                   [Sparkles, 'Overlay', 'Live text'],
-                  [Link2, 'Deliver', 'CDN cached'],
+                  [Link2, 'Deliver', 'Globally cached'],
                 ].map(([Icon, label, value], index) => {
                   const ItemIcon = Icon as typeof ImageIcon
                   return (

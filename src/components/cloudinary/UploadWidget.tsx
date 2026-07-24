@@ -44,7 +44,7 @@ export function UploadWidget({
           sources: ['local', 'camera', 'url'],
           multiple: false,
           maxFiles: 1,
-          folder: 'edge-og-studio',
+          asset_folder: 'edge-og-studio',
           tags: ['edge-og-studio', 'blog-hero'],
           context: {
             alt: altTextRef.current,
@@ -114,6 +114,12 @@ export function UploadWidget({
       toast.error('The Cloudinary Upload Widget did not load. Refresh and retry.')
       return
     }
+    widgetRef.current?.update?.({
+      context: {
+        alt: altTextRef.current,
+        caption: 'Uploaded from Edge OG Studio',
+      },
+    })
     widgetRef.current?.open()
   }
 

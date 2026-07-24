@@ -36,7 +36,7 @@ export function OgPreview({
         <div className="flex items-center gap-2">
           <Badge variant="outline" className="hidden gap-1 rounded-full sm:flex">
             <span className="size-1.5 rounded-full bg-emerald-500" />
-            Cloudinary CDN
+            Cloudinary delivery
           </Badge>
           <Tooltip>
             <TooltipTrigger

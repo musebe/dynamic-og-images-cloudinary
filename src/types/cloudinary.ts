@@ -27,6 +27,7 @@ interface UploadWidgetResult {
 interface UploadWidget {
   open: () => void
   close: () => void
+  update?: (options: Partial<UploadWidgetOptions>) => void
   destroy?: () => void
 }
 
@@ -36,7 +37,7 @@ interface UploadWidgetOptions {
   sources: string[]
   multiple: boolean
   maxFiles: number
-  folder?: string
+  asset_folder?: string
   tags?: string[]
   context?: Record<string, string>
   styles?: Record<string, unknown>
