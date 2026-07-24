@@ -87,12 +87,12 @@ export function CodeRecipe() {
           </Button>
         </div>
         <TabsContent value="metadata">
-          <pre className="code-scroll max-h-[330px] overflow-auto rounded-xl bg-[#11170f] p-5 text-left text-xs leading-6 text-[#d8e3d3]">
+          <pre className="code-scroll max-h-82.5 overflow-auto rounded-xl bg-[#11170f] p-5 text-left text-xs leading-6 text-[#d8e3d3]">
             <code>{metadataCode}</code>
           </pre>
         </TabsContent>
         <TabsContent value="component">
-          <pre className="code-scroll max-h-[330px] overflow-auto rounded-xl bg-[#11170f] p-5 text-left text-xs leading-6 text-[#d8e3d3]">
+          <pre className="code-scroll max-h-82.5 overflow-auto rounded-xl bg-[#11170f] p-5 text-left text-xs leading-6 text-[#d8e3d3]">
             <code>{componentCode}</code>
           </pre>
         </TabsContent>
